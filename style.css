@@ -1,0 +1,19 @@
+.logo{
+    height:70px;
+    width:100px;
+}
+
+.head{
+    height:500px;
+    width:800px;
+}
+
+.header{
+    display:flex;
+    justify-content: space-between;
+}
+
+.button
+{
+    color: brown;
+}
